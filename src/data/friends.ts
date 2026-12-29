@@ -15,7 +15,16 @@ export interface FriendItem {
 }
 
 // 友情链接数据
-export const friendsData: FriendItem[] = [];
+export const friendsData: FriendItem[] = [
+	{
+		id: 1,
+		title: "kW_yiwのdatabase",
+		imgurl: "https://blog.kwyiw.eu/favicon/info.gif",
+		desc: "前不见古人，后不见来者。",
+		siteurl: "https://blog.kwyiw.eu/",
+		tags: [],
+	},
+];
 
 // 获取所有友情链接数据（稳定顺序，测试可复现）
 export function getFriendsList(): FriendItem[] {

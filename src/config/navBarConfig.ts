@@ -138,7 +138,12 @@ export const LinkPresets: Record<string, NavBarLink> = {
 };
 
 const defaultNavBarConfig: NavBarConfig = {
-	links: [LinkPresets.Home, LinkPresets.Archive, LinkPresets.About],
+	links: [
+		LinkPresets.Home,
+		LinkPresets.Archive,
+		LinkPresets.Friends,
+		LinkPresets.About,
+	],
 };
 
 import { resolveI18nText } from "../utils/i18n-utils.ts";
